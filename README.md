@@ -7,12 +7,10 @@
 
 
 ## Circuit Design
-<img width="1536" height="1339" alt="image" src="https://github.com/user-attachments/assets/21926790-da54-4908-9801-1de7c502d056" />
+<img width="1600" height="1038" alt="image" src="https://github.com/user-attachments/assets/c9767456-818e-4413-bf10-b1a3c02052f9" />
 
-
-## Calculation
-<img width="568" height="795" alt="image" src="https://github.com/user-attachments/assets/8d501880-d820-4edf-a35b-e21b5dca9a56" />
-<img width="821" height="572" alt="image" src="https://github.com/user-attachments/assets/cb2ccf1e-aa29-43f4-ab54-688e297156f6" />
+## output waveform
+<img width="1600" height="869" alt="image" src="https://github.com/user-attachments/assets/e2f0b287-570c-4910-b7bd-1562667011b9" />
 
 ## result
 Thus, the analysis of a malfunctioning rectifier was done, and the faults were identified. The circuit was troubleshooted to restore proper operation.
